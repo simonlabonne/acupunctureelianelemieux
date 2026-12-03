@@ -7,7 +7,7 @@ $bleu: #2E3B40;
 $terra: hsl(32, 35%, 45%);
 $terrap: hsl(32, 35%, 65%);
 $terraf: hsl(32, 35%, 35%);
-$terratexte: hsl(32, 35%, 25%);
+$terratexte: hsl(32, 35%, 15%);
 
 $noir: #000;
 $jaune: hsl(32, 35%, 55%);
@@ -25,11 +25,11 @@ $body-color: $noir;
 @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 
 html {
-    font-size: 16px;
+    font-size: 18px;
 }
 
 body {
-    background-color: #f7f2ee;
+    background-color: hsl(38, 8%, 93%);
     font-family: "Cormorant Garamond", serif;
     font-weight: 400;
     color: $terratexte;
@@ -60,8 +60,8 @@ li::marker {
 }
 
 .navbar {
-    margin-bottom: 4rem;
-    padding: 2rem;
+    margin-bottom: 3rem;
+    padding: 1rem;
     a {
         text-decoration: none;
     }
