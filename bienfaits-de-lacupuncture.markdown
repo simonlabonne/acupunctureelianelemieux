@@ -5,7 +5,7 @@ image: "/uploads/8.jpg"
 layout: bienfaits
 ---
 
-L’acupuncture est une médecine traditionnelle orientale vieille de plus de 2 000 ans, dont les fondements reposent sur l’interrelation entre le corps et l’esprit, mais également sur notre lien avec l’environnement et les grands cycles du vivant.
+L’acupuncture est une médecine traditionnelle orientale vieille de plus de 2 000 ans, dont les fondements reposent sur l’interrelation entre le corps et l’esprit ainsi que sur notre lien avec l’environnement et les grands cycles du vivant.
 
 Selon cette approche, le Qi (prononcé « Tchi »), énergie essentielle à la vie, circule dans le corps à travers de petits réseaux nommés méridiens et participe ainsi au bon fonctionnement de l’organisme. Lorsque la circulation du Qi est perturbée, un déséquilibre peut s’installer et se manifester par différents troubles ou symptômes, qu’ils soient physiques, nerveux, hormonaux, psychologiques ou émotionnels.
 
