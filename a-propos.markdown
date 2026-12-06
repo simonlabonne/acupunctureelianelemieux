@@ -41,10 +41,6 @@ parcours: |-
   **Diplôme en masso-kinésithérapie et formations continues** (1500 h)
 
   **À noter :** Bien que mon expérience comme masso-kinésithérapeute et herboriste-naturopathe enrichisse ma pratique et mon raisonnement thérapeutique, ces approches ne peuvent être jumelées aux traitements d'acupuncture, en conformité avec les règlements de l'Ordre des acupuncteurs du Québec.
-collaborations: |-
-  ## Collaborations et référencement
-
-  Dans certains cas, la combinaison de différentes approches peut favoriser l’atteinte de résultats. Pour cette raison, je n’hésite pas à référer et à collaborer au besoin.
 image: "/uploads/IMG_9043_600.jpg"
 layout: a-propos
 ---
