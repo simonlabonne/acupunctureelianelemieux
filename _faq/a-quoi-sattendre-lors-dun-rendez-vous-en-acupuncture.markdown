@@ -10,7 +10,7 @@ Avant la première rencontre:
 Première rencontre : 
 - Répondre à plusieurs questions liées à vos symptômes, à votre santé globale et à votre hygiène de vie.
 - Observation de la langue et palpation du pouls radial (aux poignets).
-- Temps de traitement avec aiguilles environ 20 minutes.
+- Temps de traitement avec aiguilles d'environ 20 minutes.
 
 Suivis :
 - Retour sur vos symptômes à chaque rencontre pour suivre l’évolution et adapter les traitements au besoin.
