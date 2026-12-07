@@ -8,7 +8,7 @@ Voici deux mécanismes permettant d’expliquer la modulation de la douleur par 
 
 **Théorie du portillon**
 
-La moelle épinière agit comme une porte qui filtre les signaux de douleur avant qu'ils n'atteignent le cerveau. En stimulant les nerfs du toucher (par exemple, en frottant une zone après un choc ou en insérant puis en stimulant une aiguille d’acupuncture), on active des signaux plus rapides qui ferment ce portillon. Cette surcharge sensorielle bloque la route aux messages douloureux. Ceci permet d’atténuer la sensation de douleur.
+La moelle épinière agit comme une porte (portillon) qui filtre les signaux de douleur avant qu'ils n'atteignent le cerveau. En stimulant les nerfs du toucher (par exemple, en frottant une zone après un choc ou en insérant puis en stimulant une aiguille d’acupuncture), on active ainsi des signaux nerveux plus rapides qui ferment ce portillon. Cette surcharge sensorielle bloque la route aux messages douloureux. Ceci permet d’atténuer la sensation de douleur.
 
 **CIDN** (Contrôle inhibiteur diffus induit par la nociception)
 
