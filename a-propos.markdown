@@ -19,32 +19,26 @@ parcours: |-
   **Diplôme en acupuncture** (Technique au Cégep de Rosemont incluant 2000h de formation spécifique à l’acupuncture)
 
   <div class="mx-auto" style="max-width:700px;">
-
-  Formations continues :
-
-  * À venir en mai 2027 : L’art des pouls (Jean Motte)
-
-  * À venir en février 2027 : Gynécologie, les applications en acupuncture (Dominique Cornellier)
-
-  * À venir en janvier 2027 : Les addictions, méthode Chiapi (Yves Requena)
-
-  * 2026 : Approche méridiens par la technique du Dr Tan (Frédéric Bourges)
-
-  * 2026 : Recherches scientifiques en acupuncture (Stéphanie Racette)
-
-  * 2025 : RCR (Réanimation cardio respiratoire), renouvelée aux 2 ans
-
-  * 2018 : GuaSha (Francis Létourneau)
-
-  * 2018 : Ventouses thérapeutiques (Francis Létourneau)
+  <p>Formations continues :</p>
+  <ul>
+  <li>À venir en mai 2027 : L’art des pouls (Jean Motte)</li>
+  <li>À venir en février 2027 : Gynécologie, les applications en acupuncture (Dominique Cornellier)</li>
+  <li>À venir en janvier 2027 : Les addictions, méthode Chiapi (Yves Requena)</li>
+  <li>2026 : Approche méridiens par la technique du Dr Tan (Frédéric Bourges)</li>
+  <li>2026 : Recherches scientifiques en acupuncture (Stéphanie Racette)</li>
+  <li>2025 : RCR (Réanimation cardio respiratoire), renouvelée aux 2 ans</li>
+  <li>2018 : GuaSha (Francis Létourneau)</li>
+  <li>2018 : Ventouses thérapeutiques (Francis Létourneau)</li>
+  </ul>
+  </div>
 
   **Diplôme en herboristerie-naturopathie et formations continues** (2500 h)
 
   **Diplôme en masso-kinésithérapie et formations continues** (1500 h)
-
-  </div>
-
-  **À noter :** Bien que mon expérience comme masso-kinésithérapeute et herboriste-naturopathe enrichisse ma pratique et mon raisonnement thérapeutique, ces approches ne peuvent être jumelées aux traitements d'acupuncture, en conformité avec les règlements de l'Ordre des acupuncteurs du Québec.
+a_noter: "**À noter :** Bien que mon expérience comme masso-kinésithérapeute et herboriste-naturopathe
+  enrichisse ma pratique et mon raisonnement thérapeutique, ces approches ne peuvent
+  être jumelées aux traitements d'acupuncture, en conformité avec les règlements de
+  l'Ordre des acupuncteurs du Québec."
 image: "/uploads/IMG_9043-2_350x400.jpg"
 layout: a-propos
 ---
