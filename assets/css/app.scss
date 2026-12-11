@@ -7,7 +7,7 @@ $bleu: #2E3B40;
 $terra: hsl(32, 35%, 45%);
 $terrap: hsl(32, 35%, 65%);
 $terraf: hsl(32, 35%, 35%);
-$terratexte: hsl(32, 35%, 20%);
+$terratexte: hsl(32, 35%, 15%);
 
 $noir: #000;
 $jaune: hsl(32, 35%, 55%);
@@ -22,8 +22,7 @@ $body-color: $noir;
 // @import url('https://fonts.googleapis.com/css2?family=Cutive+Mono');
 // @import url('https://fonts.googleapis.com/css2?family=Open+Sans');
 @import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&display=swap');
-// @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
 
 html {
     font-size: 18px;
@@ -31,8 +30,7 @@ html {
 
 body {
     background-color: hsl(38, 8%, 93%);
-    // font-family: "Cormorant Garamond", serif;
-    font-family: "EB Garamond", serif;
+    font-family: "Cormorant Garamond", serif;
     font-weight: 400;
     color: $terratexte;
 }
