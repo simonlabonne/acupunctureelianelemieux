@@ -18,6 +18,8 @@ parcours: |-
 
   **Diplôme en acupuncture** (Technique au Cégep de Rosemont incluant 2000h de formation spécifique à l’acupuncture)
 
+  <div class="mx-auto" style="max-width:700px;">
+
   Formations continues :
 
   * À venir en mai 2027 : L’art des pouls (Jean Motte)
@@ -40,8 +42,10 @@ parcours: |-
 
   **Diplôme en masso-kinésithérapie et formations continues** (1500 h)
 
+  </div>
+
   **À noter :** Bien que mon expérience comme masso-kinésithérapeute et herboriste-naturopathe enrichisse ma pratique et mon raisonnement thérapeutique, ces approches ne peuvent être jumelées aux traitements d'acupuncture, en conformité avec les règlements de l'Ordre des acupuncteurs du Québec.
-image: "/uploads/IMG_9043_600.jpg"
+image: "/uploads/IMG_9043-2_350x400.jpg"
 layout: a-propos
 ---
 
