@@ -39,7 +39,7 @@ a_noter: "**À noter :** Bien que mon expérience comme masso-kinésithérapeute
   enrichisse ma pratique et mon raisonnement thérapeutique, ces approches ne peuvent
   être jumelées aux traitements d'acupuncture, en conformité avec les règlements de
   l'Ordre des acupuncteurs du Québec."
-image: "/uploads/IMG_9043-2_255x400.jpg"
+image: "/uploads/IMG_9043-2_510x800.jpg"
 layout: a-propos
 ---
 
