@@ -6,7 +6,7 @@ contact: "<a class=\"btn btn-primary btn-lg\" href=\"https://www.gorendezvous.co
   téléphone : <a style=\"font-size: 14px;font-family: sans-serif;\" href=\"tel:514-299-3617\">514
   299-3617</a><br>\n\nJe pratique à Ahuntsic-Cartierville sur la rue de Lille dans
   mon bureau annexé à mon domicile. L’adresse exacte vous sera communiquée lors de
-  la prise de rdv. "
+  la prise de rdv. \n"
 premiere_image: "/uploads/Capture%20d%E2%80%99e%CC%81cran,%20le%202026-10-06%20a%CC%80%2016.53.20_600.png"
 horaire: |-
   <table class="table table-striped" style="width:100%;font-size: 14px;font-family: sans-serif;">
@@ -46,11 +46,11 @@ tarifs: |-
           <td class="has-text-right">100&nbsp;$</td>
       </tr>
       <tr>
-          <td>1<sup>er</sup> rendez-vous - enfant de moins de 12 ans (60&nbsp;min)</td>
+          <td>1<sup>er</sup> rendez-vous - enfant 12 ans et moins (60&nbsp;min)</td>
           <td class="has-text-right">100&nbsp;$</td>
       </tr>
       <tr>
-          <td>Suivi - enfant de moins de 12 ans (45&nbsp;min)</td>
+          <td>Suivi - enfant 12 ans et moins (45&nbsp;min)</td>
           <td class="has-text-right">80&nbsp;$</td>
       </tr>
       </tbody>
@@ -59,6 +59,8 @@ recu: |-
   <h4>Reçu d'assurance de <a href="https://o-a-q.org/" target="_blank">l'Ordre des acupuncteurs du Québec</a></h4>
 
   <p class="text-secondary">Les frais en acupuncture sont exonérés de taxes, sont couvert par la majorité des assurances et peuvent faire partie des réclamations de frais de santé dans le rapport d’impôt.</p>
+
+  Je suis membre de l'Ordre des acupuncteurs du Québec et de l'Association des acupuncteurs du Québec
 politique_text: |-
   ## Politique d’annulation
 
