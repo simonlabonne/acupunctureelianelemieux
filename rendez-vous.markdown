@@ -1,8 +1,9 @@
 ---
 title: Prendre rendez-vous
 image: "/uploads/hhach-chamomiles-7272602_600.jpg"
-contact: "<a class=\"btn btn-primary btn-lg\" href=\"https://www.gorendezvous.com/elianelemieux?companyId=141705\"
-  target=\"_blank\">Par GOrendezvous</a> \n\nPar courriel : <a href=\"mailto:eliane.lemieux.ac@gmail.com\">eliane.lemieux.ac@gmail.com</a><br>\n\nPar
+contact: "<a class=\"btn btn-primary btn-md\" href=\"https://www.gorendezvous.com/elianelemieux?companyId=141705\"
+  target=\"_blank\">Par GOrendezvous</a> \n\nPar courriel : <a style=\"font-size:
+  14px;font-family: sans-serif;\" href=\"mailto:eliane.lemieux.ac@gmail.com\">eliane.lemieux.ac@gmail.com</a><br>\n\nPar
   téléphone : <a style=\"font-size: 14px;font-family: sans-serif;\" href=\"tel:514-299-3617\">514
   299-3617</a><br>\n\nJe pratique à Ahuntsic-Cartierville sur la rue de Lille dans
   mon bureau annexé à mon domicile. L’adresse exacte vous sera communiquée lors de
@@ -37,27 +38,31 @@ deuxieme_image: "/uploads/Capture%20d%E2%80%99e%CC%81cran,%20le%202026-10-06%20a
 tarifs: |-
   <table class="table table-striped" style="font-size: 14px;font-family: sans-serif;">
       <tbody>
-      <tr>
-          <td>1<sup>er</sup> rendez-vous (75&nbsp;min)</td>
-          <td class="has-text-right">120&nbsp;$</td>
-      </tr>
-      <tr>
-          <td>Suivi (60&nbsp;min)</td>
-          <td class="has-text-right">100&nbsp;$</td>
-      </tr>
-      <tr>
-          <td>1<sup>er</sup> rendez-vous - enfant 12 ans et moins (60&nbsp;min)</td>
-          <td class="has-text-right">100&nbsp;$</td>
-      </tr>
-      <tr>
-          <td>Suivi - enfant 12 ans et moins (45&nbsp;min)</td>
-          <td class="has-text-right">80&nbsp;$</td>
-      </tr>
+          <tr>
+              <td>1<sup>er</sup> rendez-vous (75&nbsp;min)</td>
+              <td class="has-text-right">120&nbsp;$</td>
+          </tr>
+          <tr>
+              <td>Suivi (60&nbsp;min)</td>
+              <td class="has-text-right">100&nbsp;$</td>
+          </tr>
+          <tr>
+              <td>1<sup>er</sup> rendez-vous - enfant 12 ans et moins (60&nbsp;min)</td>
+              <td class="has-text-right">100&nbsp;$</td>
+          </tr>
+          <tr>
+              <td>Suivi - enfant 12 ans et moins (45&nbsp;min)</td>
+              <td class="has-text-right">80&nbsp;$</td>
+          </tr>
+          <tr>
+              <td colspan="2">
+                  <p>Reçu d'assurance de <a href="https://o-a-q.org/" target="_blank">l'Ordre des acupuncteurs du
+                          Québec</a></p>
+              </td>
+          </tr>
       </tbody>
   </table>
 recu: |-
-  <h4>Reçu d'assurance de <a href="https://o-a-q.org/" target="_blank">l'Ordre des acupuncteurs du Québec</a></h4>
-
   <p class="text-secondary">Les frais en acupuncture sont exonérés de taxes, sont couvert par la majorité des assurances et peuvent faire partie des réclamations de frais de santé dans le rapport d’impôt.</p>
 
   Je suis membre de l'Ordre des acupuncteurs du Québec et de l'Association des acupuncteurs du Québec
