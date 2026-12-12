@@ -46,11 +46,11 @@ tarifs: |-
           <td class="has-text-right">100&nbsp;$</td>
       </tr>
       <tr>
-          <td>1<sup>er</sup> rendez-vous - enfant de moins de 12 ans (60&nbsp;min)</td>
+          <td>1<sup>er</sup> rendez-vous - enfant 12 ans et moins (60&nbsp;min)</td>
           <td class="has-text-right">100&nbsp;$</td>
       </tr>
       <tr>
-          <td>Suivi - enfant de moins de 12 ans (45&nbsp;min)</td>
+          <td>Suivi - enfant 12 ans et moins (45&nbsp;min)</td>
           <td class="has-text-right">80&nbsp;$</td>
       </tr>
       </tbody>
