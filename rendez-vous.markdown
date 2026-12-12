@@ -2,7 +2,8 @@
 title: Prendre rendez-vous
 image: "/uploads/hhach-chamomiles-7272602_600.jpg"
 contact: "<a class=\"btn btn-primary btn-md\" href=\"https://www.gorendezvous.com/elianelemieux?companyId=141705\"
-  target=\"_blank\">Par GOrendezvous</a> \n\nPar courriel : <a href=\"mailto:eliane.lemieux.ac@gmail.com\">eliane.lemieux.ac@gmail.com</a><br>\n\nPar
+  target=\"_blank\">Par GOrendezvous</a> \n\nPar courriel : <a style=\"font-size:
+  14px;font-family: sans-serif;\" href=\"mailto:eliane.lemieux.ac@gmail.com\">eliane.lemieux.ac@gmail.com</a><br>\n\nPar
   téléphone : <a style=\"font-size: 14px;font-family: sans-serif;\" href=\"tel:514-299-3617\">514
   299-3617</a><br>\n\nJe pratique à Ahuntsic-Cartierville sur la rue de Lille dans
   mon bureau annexé à mon domicile. L’adresse exacte vous sera communiquée lors de
