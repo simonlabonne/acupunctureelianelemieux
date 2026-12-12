@@ -5,8 +5,8 @@ layout: default
 <h1>{{ page.title }}</h1>
 
 <div class="row align-items-center justify-content-md-center">
-  <div class="mb-3 mb-sm-0 col-sm-4 mr-4">
-    <img src="{{ page.image }}">
+  <div class="mb-3 mb-sm-0 col-sm-4 mr-4" style="text-align: right;">
+    <img src="{{ page.image }}" style="max-width: 260px;">
   </div>
   <div class="col-sm-4">
     {{ page.contact | markdownify }}
@@ -16,6 +16,7 @@ layout: default
 <br>
 
 <div class="row justify-content-md-center">
+  <div class="col-sm-1"></div>
   <div class="col-sm-4">
     <h2>Horaire</h2>
     {{ page.horaire }}
@@ -28,7 +29,7 @@ layout: default
 
 <div class="row align-items-center justify-content-md-center text-center">
   <div class="col-sm-8">
-    {{ page.recu | markdownify }}
+    {{ page.recu_text | markdownify }}
   </div>
 </div>
 
