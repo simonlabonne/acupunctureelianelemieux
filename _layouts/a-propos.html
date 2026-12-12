@@ -15,18 +15,18 @@ layout: default
 <!-- End div container -->
 </div>
 <!-- Parcours -->
-<div style="padding: 2rem 0 0 0; background-color: hsl(50, 15%, 86%);">
-  <div class="container">
-    <div class="row align-items-center justify-content-md-center">
-      <div class="col-sm-10">
-        {{ page.parcours | markdownify }}
-      </div>
+<div class="container" style="padding: 2rem 0 0 0; background-color: hsl(50, 15%, 86%); border-radius: 1rem;">
+  <div class="row align-items-center justify-content-md-center">
+    <div class="col-sm-9">
+      {{ page.parcours | markdownify }}
     </div>
   </div>
 </div>
 <!-- À noter -->
-<div style="padding: 2rem 0; background-color: hsl(50, 15%, 75%); margin-bottom: -4rem;">
-  <div class="container"> 
-    {{ page.a_noter | markdownify }}
+<div style="margin-bottom:-4rem">
+  <div style="padding: 2rem; background-color: hsl(50, 15%, 75%); margin-bottom: -4rem;margin: 2rem auto;border-radius: 1rem;">
+    <div class="container"> 
+      {{ page.a_noter | markdownify }}
+    </div>
   </div>
 </div>
