@@ -62,10 +62,10 @@ tarifs: |-
           </tr>
       </tbody>
   </table>
-recu: |-
+recu_text: |-
   <p class="text-secondary">Les frais en acupuncture sont exonérés de taxes, sont couvert par la majorité des assurances et peuvent faire partie des réclamations de frais de santé dans le rapport d’impôt.</p>
 
-  Je suis membre de l'Ordre des acupuncteurs du Québec et de l'Association des acupuncteurs du Québec
+  Je suis membre de l'[Ordre des acupuncteurs du Québec](https://o-a-q.org/) et de l'[Association des acupuncteurs du Québec](https://acupuncture-quebec.com/).
 politique_text: |-
   ## Politique d’annulation
 
