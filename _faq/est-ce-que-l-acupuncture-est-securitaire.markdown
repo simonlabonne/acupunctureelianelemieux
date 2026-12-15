@@ -19,7 +19,7 @@ La sécurité associée à l'acupuncture est assurée de différentes façons:
 - Disposition des aiguilles de façon sécuritaire dans des bacs de déchets bio-médicaux. 
 - Bacs bio-médicaux ensuite gérés par des compagnies spécialisées qui détruisent les aiguilles.
 
-**Sécurité d'insertion d'aiguille**
+**Sécurité en lien avec l'insertion d'aiguille**
 
 - Aiguilles choisies en fonction de la sensibilité de la personne, de son âge et de sa condition de santé.
 - Angles d'insertions et profondeur tenant compte de la personne et de l'anatomie sous-jacente.
