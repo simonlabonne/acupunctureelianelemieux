@@ -1,12 +1,8 @@
 ---
-title: Aiguilles, sensations et sécurité
+title: Aiguilles et sensations
 date: 2026-11-10 10:53:00 -05:00
 position: 4
 ---
-
-**Aiguilles stériles à usage unique**
-
-Les aiguilles utilisées en acupuncture au Québec sont stériles, à usage unique et disposées de façon sécuritaire dans des bacs de déchets bio-médicaux. Ces bacs sont ensuite gérés par des compagnies spécialisées qui détruisent les aiguilles.
 
 **Aiguilles et sensations**
 
