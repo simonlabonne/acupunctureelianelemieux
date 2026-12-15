@@ -1,5 +1,5 @@
 ---
-title: Aiguilles et sensations
+title: Quelles sont les sensations possibles en lien avec les aiguilles ?
 date: 2026-11-10 10:53:00 -05:00
 position: 4
 ---
