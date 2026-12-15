@@ -1,6 +1,7 @@
 ---
 title: Est-ce que la profession est encadrée par un ordre professionnel ?
 date: 2026-12-15 16:40:00 -05:00
+position: 6
 ---
 
 Oui, l'acupuncture au Québec est encadrée par l'Ordre des acupuncteurs du Québec. 
