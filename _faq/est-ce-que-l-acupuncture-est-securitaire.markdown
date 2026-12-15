@@ -13,13 +13,16 @@ La sécurité associée à l'acupuncture est assurée de différentes façons :
 - Nettoyage des lieux et des autres outils entre chaque patient.
 - Désinfection régulière des mains ainsi que de chaque zone où une aiguille est insérée. 
 
-**Aiguilles**
+**Aiguilles sécuritaires**
 
 - Aiguilles stériles et à usage unique. Généralement faites d'acier inoxydable de qualité chirurgicale.
-- Disposition des aiguilles de façon sécuritaire dans des bacs de déchets bio-médicaux. 
+
+**Disposition sécuritaire des aiguilles**
+
+- Aiguilles disposées dans des bacs de déchets bio-médicaux. 
 - Bacs bio-médicaux ensuite gérés par des compagnies spécialisées qui détruisent les aiguilles.
 
-**Sécurité en lien avec l'insertion d'aiguille**
+**Insertion d'aiguille sécuritaire**
 
 - Aiguilles choisies en fonction de la sensibilité de la personne, de son âge et de sa condition de santé.
 - Angles d'insertions et profondeur tenant compte de la personne et de l'anatomie sous-jacente.
