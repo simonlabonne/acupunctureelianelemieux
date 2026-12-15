@@ -6,7 +6,7 @@ position: 3
 
 La formation en acupuncture au Québec est une technique de 3 ans à temps plein. En plus de couvrir la matière de la médecine chinoise, ce cursus donne également accès à un solide bagage en anatomie, physiologie, médecine clinique et hygiène et asepsie. 
 
-La sécurité associée à l'acupuncture est assurée de différentes façons:
+La sécurité associée à l'acupuncture est assurée de différentes façons :
 
 **Hygiène et asepsie**
 
