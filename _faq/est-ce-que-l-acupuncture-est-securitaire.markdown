@@ -10,7 +10,7 @@ La sécurité associée à l'acupuncture est assurée de différentes façons :
 
 **Hygiène et asepsie**
 
-- Nettoyage des lieux et des autres outils entre chaque patient.
+- Nettoyage des lieux et des autres outils utilisés entre chaque patient.
 - Désinfection régulière des mains ainsi que de chaque zone où une aiguille est insérée. 
 
 **Aiguilles sécuritaires**
