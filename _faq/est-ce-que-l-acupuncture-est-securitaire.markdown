@@ -1,7 +1,7 @@
 ---
 title: Est-ce que l'acupuncture est sécuritaire ?
 date: 2026-12-15 14:10:00 -05:00
-position: 1
+position: 3
 ---
 
 La formation en acupuncture au Québec est une technique de 3 ans à temps plein. En plus de couvrir la matière de la médecine chinoise, ce cursus donne également accès à un solide bagage en anatomie, physiologie, médecine clinique et hygiène et asepsie. 

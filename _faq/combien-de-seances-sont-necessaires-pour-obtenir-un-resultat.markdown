@@ -1,7 +1,7 @@
 ---
 title: Combien de séances sont nécessaires pour obtenir un résultat ?
 date: 2026-11-10 10:51:00 -05:00
-position: 2
+position: 1
 ---
 
 Le nombre de séances permettant d'optimiser l'obtention de résultat dépend de divers facteurs.
