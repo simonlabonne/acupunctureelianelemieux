@@ -6,7 +6,7 @@ intro: "<p>Les traitements d’acupuncture s’avèrent bénéfiques autant dans
   troubles hormonaux, de douleurs physiques ou de bouleversements psychologiques ou
   émotionnels. En plus de favoriser la détente et le bien-être, les traitements permettent
   également d’augmenter la vitalité globale.</p>"
-image: "/uploads/2.jpg"
+image: "/uploads/3.jpg"
 layout: raisons
 ---
 
