@@ -21,14 +21,14 @@ parcours: |-
   <div class="mx-auto" style="max-width:700px;">
   <p>Formations continues :</p>
   <ul>
-  <li>À venir en mai 2027 : L’art des pouls (Jean Motte)</li>
-  <li>À venir en février 2027 : Gynécologie, les applications en acupuncture (Dominique Cornellier)</li>
-  <li>À venir en janvier 2027 : Les addictions, méthode Chiapi (Yves Requena)</li>
-  <li>2026 : Approche méridiens par la technique du Dr Tan (Frédéric Bourges)</li>
-  <li>2026 : Recherches scientifiques en acupuncture (Stéphanie Racette)</li>
+  <li>À venir en mai 2027 : L’art des pouls - Jean Motte, Ac.</li>
+  <li>À venir en février 2027 : Gynécologie, les applications en acupuncture - Dominique Cornellier, Ac.</li>
+  <li>À venir en janvier 2027 : Les addictions, méthode Chiapi - Yves Requena, Dr, Ac.</li>
+  <li>2026 : Approche méridiens par la technique du Dr Tan - Frédéric Bourges, Ac.</li>
+  <li>2026 : Recherches scientifiques en acupuncture - Stéphanie Racette, Ac.</li>
   <li>2025 : RCR (Réanimation cardio respiratoire), renouvelée aux 2 ans</li>
-  <li>2018 : GuaSha (Francis Létourneau)</li>
-  <li>2018 : Ventouses thérapeutiques (Francis Létourneau)</li>
+  <li>2018 : GuaSha - Francis Létourneau, Ac.</li>
+  <li>2018 : Ventouses thérapeutiques - Francis Létourneau, Ac.</li>
   </ul>
   </div>
 
